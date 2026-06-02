@@ -1,0 +1,42 @@
+.movie-card {
+  width: 200px;
+  background-color: #222;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 20px;
+}
+
+.movie-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.movie-card h3 {
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+.movie-card p {
+  color: #ffcc00;
+}
+
+.movie-card {
+  transition: transform 0.3s;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+}
+
+.movie-card-link {
+  color: white;
+  text-decoration: none;
+}
+
+.movie-card button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
